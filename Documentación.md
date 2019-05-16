@@ -127,5 +127,83 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 * Recibir del servidor confirmación sobre la eliminación del índice.
 * Actualización de la interfaz.
 
+**Plan de iteraciones**
+***
+
+**Iteración 1**
+
+* Creación de la pantalla principal.(1.a)
+* Conexión con el servidor. (2.a)
+* Manejar conexiones con el cliente. (Servidor)(2.b) 
+* Verificar que tipo de acción se desea realizar. (Servidor)(2.c) 
+* Creación de espacio en ventana principal para poder acceder a otra ventana y crear un nuevo esquema. (2.d)
+* Creación de ventana para crear esquema.(2.e)
+* Creación de espacio en la ventana principal para acceder a ventana donde pueda agregar datos a un esquema previamente creado. (ventana principal) (5.a)
+* Creación de espacio en ventana principal para acceder a ventana donde se pueda crear un nuevo índice. (10.a)
+* Creación de un espacio en la ventana principal para poder acceder a otra ventana a modificar los datos de cierto esquema. (ventana principal) (3.a)
+* Creación de espacio en ventana principal para acceder a ventana donde se puedan eliminar ciertos datos de la colección seleccionada.(9.a)
+* Creación de espacio en ventana principal para poder eliminar un índice creado.(12.a)
+
+**Iteración 2**
+
+* Enviar la información reunida del nuevo esquema al servidor para crearlo.(2.f)
+* Creación del nuevo esquema (Servidor).(2.g)
+* Recepción de confirmación sobre el nuevo esquema que se desea crear.(2.i)
+* Mostrar en pantalla principal el nuevo esquema creado (actualizar interfaz). (2.j)
+* Creación de ventana para introducir los datos que se van a ingresar al esquema.(5.b)
+* Envío de datos al servidor para su correcto almacenamiento. (5.d)
+* Recepción de respuesta del servidor sobre la creación de la colección de datos. (5.e)
+* Actualización de la interfaz con los nuevos datos.(5.f)
+* En la ventana para ingresar datos, crear la opción que permita hacer uno o varios join con algún esquema en caso de ser necesario.(6.a)
+
+**Iteración 3**
+
+* Creación de las estructuras de datos disponibles (árboles).(11.a)
+* Creación de ventana para buscar información de los esquemas creados. (7.a)
+* Jalar los datos que estén relacionados con join.(7.b)
+* Obtener todas las coincidencias con respecto a la búsqueda.(7.c)
+* Mostrar los datos en la interfaz.(7.d)
+
+**Iteración 4**
+
+* Permitir al usuario seleccionar que tipo de Árbol desea utilizar para el nuevo índice.(11.b)
+* Enviar al Servidor la información sobre el índice que se desea crear.(11.c)
+* Creación del nuevo índice (Servidor).(11.d)
+* Recibir confirmación del servidor sobre creación del índice.(11.e)
+* Actualización de la interfaz.(11.f)
+
+**Iteración 5**
+
+* Creación de ventana para modificar los atributos, tipos y tamaño de los datos.(3.b)
+* Cargar la información actual del esquema.(3.c)
+* Modificar la información y enviarla al servidor para que se realice el cambio.(3.d)
+* Cambiar la estructura del esquema (Servidor).(3.e)
+* Recibir los datos y actualizar la interfaz.(3.g)
+
+**Iteración 6**
+
+* Permitir al usuario elegir un campo de búsqueda. (8.a)
+* Permitir al usuario si desea buscar con o sin índice. (8.b)
+*  Si se desea utilizar un índice se debe permitir al usuario especificar el que desea utilizar. (8.c)
+* Codificación y decodificación de datos. (BASE64) (2.h)
+
+**Iteración 7**
+
+* Creación de espacio en ventana principal para eliminar un esquema. (4.a)
+* Validación de que no se pueda eliminar un esquema si hay un join con otro esquema.(4.b)
+* Validación de que no se pueda eliminar un dato si hay un join con otro esquema. (9.b)
+* Envío de la nueva información al servidor para que sea actualizada la colección de datos.(9.c)
+* Actualización de la información en el servidor.(9.d)
+* Recepción de confirmación de la actualización de los datos.(9.e)
+* Actualización de la interfaz con los nuevos datos.(9.f)
+
+**Iteración 8**
+
+* Eliminación del índice seleccionado (Servidor). (12.b)
+* Recibir del servidor confirmación sobre la eliminación del índice.(12.c)
+* Actualización de la interfaz.(12.d)
+
+
+
 
 
