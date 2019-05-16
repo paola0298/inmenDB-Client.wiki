@@ -19,7 +19,8 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 9. Borrar índices. 
 
 **Historias de usuario**
-    1. Como usuario quiero que haya una interfaz intuitiva, para así poder manejar los datos de una mejor manera y evitar errores.
+1. Como usuario quiero que haya una interfaz intuitiva, para así poder manejar los datos de una mejor manera y evitar errores.
+
 
     2. Como usuario espero poder crear nuevos esquemas para poder almacenar distintas colecciones de datos.
 
