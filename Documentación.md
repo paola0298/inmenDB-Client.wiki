@@ -211,6 +211,7 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 
 En servidor recibe:
 
+
 “createScheme” : “información del esquema” 
 
 “deleteScheme” : “id del esquema que se desea eliminar”
