@@ -19,55 +19,53 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 9. Borrar índices. 
 
 **Historias de usuario**
-1. Como usuario quiero que haya una interfaz intuitiva, para así poder manejar los datos de una mejor manera y evitar errores.
+1.Como usuario quiero que haya una interfaz intuitiva, para así poder manejar los datos de una mejor manera y evitar errores.
 
+2.Como usuario espero poder crear nuevos esquemas para poder almacenar distintas colecciones de datos.
 
-2. Como usuario espero poder crear nuevos esquemas para poder almacenar distintas colecciones de datos.
+3.Como usuario espero poder elegir un tipo de búsqueda del sistema.
+4.Como usuario quiero poder modificar la información presente en cada uno los esquemas creados, para poder mantener la información lo más actualizada posible.
 
-3. Como usuario espero poder elegir un tipo de búsqueda del sistema.
+5.Como usuario quiero poder eliminar de forma segura los esquemas que he creado, para no afectar la integridad de los demás.
 
-4. Como usuario quiero poder modificar la información presente en cada uno los esquemas creados, para poder mantener la información lo más actualizada posible.
+6.Como usuario espero poder accesar a un menú donde tenga la posibilidad de agregar colecciones de datos a esquemas previamente creados.
 
-5. Como usuario quiero poder eliminar de forma segura los esquemas que he creado, para no afectar la integridad de los demás.
+7.Como usuario espero que pueda enlazar datos entre distintos esquemas, para que la base de datos sea más versátil.
 
-6. Como usuario espero poder accesar a un menú donde tenga la posibilidad de agregar colecciones de datos a esquemas previamente creados.
+8.Como usuario quiero poder buscar elementos en los esquemas creados.
 
-7. Como usuario espero que pueda enlazar datos entre distintos esquemas, para que la base de datos sea más versátil.
+9.Como usuario espero poder elegir de qué manera realizar las búsquedas en los esquemas creados.
 
-8. Como usuario quiero poder buscar elementos en los esquemas creados.
+10.Como usuario espero poder borrar datos en un esquema de manera segura, con el fin de evitar errores si hay varios esquemas enlazados.
 
-9. Como usuario espero poder elegir de qué manera realizar las búsquedas en los esquemas creados.
+11.Como usuario espero que haya un menú donde pueda crear nuevos índices seleccionado el tipo, con el fin de hacer la búsqueda lo más eficiente posible.
 
-10. Como usuario espero poder borrar datos en un esquema de manera segura, con el fin de evitar errores si hay varios esquemas enlazados.
+12.Como usuario quiero elegir el algoritmo de búsqueda en la base de datos.
 
-11. Como usuario espero que haya un menú donde pueda crear nuevos índices seleccionado el tipo, con el fin de hacer la búsqueda lo más eficiente posible.
-
-12. Como usuario quiero elegir el algoritmo de búsqueda en la base de datos.
-
-13. Como usuario espero poder borrar índices que he creado.
+13.Como usuario espero poder borrar índices que he creado.
 
 **Distribución de historias de usuario por criticalidad**
 
 **Descomposición de historia de usuario en tareas**
-1.Como usuario quiero que haya una interfaz intuitiva, para así poder manejar los datos de una mejor manera y evitar errores.
-2.Creación de la pantalla principal.
-3.Como usuario espero poder crear nuevos esquemas para poder almacenar distintas colecciones de datos.
-4.Conexión con el servidor.
-5.Manejar conexiones con el cliente. (Servidor) 
-6.Verificar que tipo de acción se desea realizar. (Servidor) 
-7.Creación de espacio en ventana principal para poder acceder a otra ventana y crear un nuevo esquema.
-8.Creación de ventana para crear esquema.
-9.Enviar la información reunida del nuevo esquema al servidor para crearlo.
-10.Creación del nuevo esquema (Servidor).
-11.Codificación y decodificación de datos. (BASE64) 
-12.Recepción de confirmación sobre el nuevo esquema que se desea crear.
-13.Mostrar en pantalla principal el nuevo esquema creado (actualizar interfaz).
-14.Como usuario quiero poder modificar la información presente en cada uno los esquemas creados, para poder mantener la información lo más actualizada posible.
-15.Creación de un espacio en la ventana principal para poder acceder a otra ventana a modificar los datos de cierto esquema. (ventana principal)
-16.Creación de ventana para modificar los atributos, tipos y tamaño de los datos.
-17.Cargar la información actual del esquema.
-18.Modificar la información y enviarla al servidor para que se realice el cambio.
-19.Cambiar la estructura del esquema (Servidor).
+* * 1.Como usuario quiero que haya una interfaz intuitiva, para así poder manejar los datos de una mejor manera y evitar errores.
+* * Creación de la pantalla principal.
+Como usuario espero poder crear nuevos esquemas para poder almacenar distintas colecciones de datos.
+Conexión con el servidor.
+Manejar conexiones con el cliente. (Servidor) 
+Verificar que tipo de acción se desea realizar. (Servidor) 
+Creación de espacio en ventana principal para poder acceder a otra ventana y crear un nuevo esquema.
+Creación de ventana para crear esquema.
+Enviar la información reunida del nuevo esquema al servidor para crearlo.
+Creación del nuevo esquema (Servidor).
+Codificación y decodificación de datos. (BASE64) 
+Recepción de confirmación sobre el nuevo esquema que se desea crear.
+Mostrar en pantalla principal el nuevo esquema creado (actualizar interfaz).
+Como usuario quiero poder modificar la información presente en cada uno los esquemas creados, para poder mantener la información lo más actualizada posible.
+Creación de un espacio en la ventana principal para poder acceder a otra ventana a modificar los datos de cierto esquema. (ventana principal)
+Creación de ventana para modificar los atributos, tipos y tamaño de los datos.
+Cargar la información actual del esquema.
+Modificar la información y enviarla al servidor para que se realice el cambio.
+Cambiar la estructura del esquema (Servidor).
 
 
 Recibir los datos y actualizar la interfaz.
