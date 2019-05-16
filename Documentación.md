@@ -94,9 +94,10 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 * Actualización de la información en el servidor.
 * Recepción de confirmación de la actualización de los datos.
 * Actualización de la interfaz con los nuevos datos.
+
 10.Como usuario espero que haya un menú donde pueda crear nuevos índices seleccionado el tipo, con el fin de hacer la búsqueda lo más eficiente posible.
 * Creación de espacio en ventana principal para acceder a ventana donde se pueda crear un nuevo índice.
-* * Como usuario quiero elegir el algoritmo de búsqueda en la base de datos.
+11. Como usuario quiero elegir el algoritmo de búsqueda en la base de datos.
 * * Creación de las estructuras de datos disponibles (árboles).
 * * Árbol binario de búsqueda
 * * Árbol AVL
@@ -110,6 +111,7 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 * Creación del nuevo índice (Servidor).
 * Recibir confirmación del servidor sobre creación del índice.
 * Actualización de la interfaz.
+
 12.Como usuario espero poder borrar índices que he creado.
 * Creación de espacio en ventana principal para poder eliminar un índice creado.
 * Eliminación del índice seleccionado (Servidor).
