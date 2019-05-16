@@ -46,6 +46,8 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 
 **Distribución de historias de usuario por criticalidad**
 
+![Dsitribucion](res/images/distribucion.JPG)
+
 **Descomposición de historia de usuario en tareas**
 
 1.Como usuario quiero que haya una interfaz intuitiva, para así poder manejar los datos de una mejor manera y evitar errores.
