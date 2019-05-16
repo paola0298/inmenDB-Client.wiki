@@ -204,8 +204,10 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 * Actualización de la interfaz.(12.d)
 
 **Estructura de comunicación JSON**
+***
 
-Actions: 
+
+**Actions: **
 
 En servidor recibe:
 
@@ -226,6 +228,32 @@ En servidor recibe:
 “createIndex” : “id del esquema, id de la colección, columna sobre la que se aplicará el índice, tipo de estructura para búsqueda (árbol)” 
 
 “deleteIndex” : “id del esquema, id de la colección, id del índice”
+
+**En cliente recibe:**
+
+“createScheme” : “status, información actualizada” 
+
+“deleteScheme” : “status”
+
+“modifyScheme” : “status, nueva configuración”
+
+“queryScheme” : “status, información consultada”
+
+“insertData” : “status, información actualizada”
+
+“deleteData” : “status”
+
+“queryData” : “status, resultado de la búsqueda”
+
+“createIndex” : “status, información actualizada”
+
+ “deleteIndex” : “status”
+
+**Status:**
+Estas opciones las envía el servidor y las recibe el cliente 
+* success
+* failed
+
 
 
 
