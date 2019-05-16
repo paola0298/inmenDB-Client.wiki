@@ -206,8 +206,7 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 **Estructura de comunicación JSON**
 ***
 
-
-**Actions: **
+**Actions:**
 
 En servidor recibe:
 
