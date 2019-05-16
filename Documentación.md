@@ -47,3 +47,79 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 13. Como usuario espero poder borrar índices que he creado.
 
 **Distribución de historias de usuario por criticalidad**
+
+**Descomposición de historia de usuario en tareas**
+1.Como usuario quiero que haya una interfaz intuitiva, para así poder manejar los datos de una mejor manera y evitar errores.
+2.Creación de la pantalla principal.
+3.Como usuario espero poder crear nuevos esquemas para poder almacenar distintas colecciones de datos.
+4.Conexión con el servidor.
+5.Manejar conexiones con el cliente. (Servidor) 
+6.Verificar que tipo de acción se desea realizar. (Servidor) 
+7.Creación de espacio en ventana principal para poder acceder a otra ventana y crear un nuevo esquema.
+8.Creación de ventana para crear esquema.
+9.Enviar la información reunida del nuevo esquema al servidor para crearlo.
+10.Creación del nuevo esquema (Servidor).
+11.Codificación y decodificación de datos. (BASE64) 
+12.Recepción de confirmación sobre el nuevo esquema que se desea crear.
+13.Mostrar en pantalla principal el nuevo esquema creado (actualizar interfaz).
+14.Como usuario quiero poder modificar la información presente en cada uno los esquemas creados, para poder mantener la información lo más actualizada posible.
+15.Creación de un espacio en la ventana principal para poder acceder a otra ventana a modificar los datos de cierto esquema. (ventana principal)
+16.Creación de ventana para modificar los atributos, tipos y tamaño de los datos.
+17.Cargar la información actual del esquema.
+18.Modificar la información y enviarla al servidor para que se realice el cambio.
+19.Cambiar la estructura del esquema (Servidor).
+
+
+Recibir los datos y actualizar la interfaz.
+Como usuario quiero poder eliminar de forma segura los esquemas que he creado, para no afectar la integridad de los demás.
+Creación de espacio en ventana principal para eliminar un esquema.
+Validación de que no se pueda eliminar un esquema si hay un join con otro esquema.
+Como usuario espero poder accesar a un menú donde tenga la posibilidad de agregar colecciones de datos a esquemas previamente creados.
+Creación de espacio en la ventana principal para acceder a ventana donde pueda agregar datos a un esquema previamente creado. (ventana principal)
+Creación de ventana para introducir los datos que se van a ingresar al esquema.
+
+Envío de datos al servidor para su correcto almacenamiento.
+Recepción de respuesta del servidor sobre la creación de la colección de datos.
+Actualización de la interfaz con los nuevos datos.
+Como usuario espero que pueda enlazar datos entre distintos esquemas, para que la base de datos sea más versátil.
+En la ventana para ingresar datos, crear la opción que permita hacer uno o varios join con algún esquema en caso de ser necesario.
+Como usuario quiero poder buscar información en los esquemas creados.
+Creación de ventana para buscar información de los esquemas creados.
+Jalar los datos que estén relacionados con join.(atributo único)
+Obtener todas las coincidencias con respecto a la búsqueda.
+Mostrar los datos en la interfaz.
+Como usuario espero poder elegir de qué manera realizar las búsquedas en los esquemas creados.
+Permitir al usuario elegir un campo de búsqueda.
+Permitir al usuario si desea buscar con o sin índice. 
+ Si se desea utilizar un índice se debe permitir al usuario especificar el que desea utilizar.
+Como usuario espero poder borrar datos en un esquema de manera segura, con el fin de evitar errores si hay varios esquemas enlazados.
+Creación de espacio en ventana principal para acceder a ventana donde se puedan eliminar ciertos datos de la colección seleccionada.
+Validación de que no se pueda eliminar un dato si hay un join con otro esquema.
+Envío de la nueva información al servidor para que sea actualizada la colección de datos.
+Actualización de la información en el servidor.
+Recepción de confirmación de la actualización de los datos.
+Actualización de la interfaz con los nuevos datos.
+Como usuario espero que haya un menú donde pueda crear nuevos índices seleccionado el tipo, con el fin de hacer la búsqueda lo más eficiente posible.
+Creación de espacio en ventana principal para acceder a ventana donde se pueda crear un nuevo índice.
+Como usuario quiero elegir el algoritmo de búsqueda en la base de datos.
+Creación de las estructuras de datos disponibles (árboles).
+Árbol binario de búsqueda
+Árbol AVL
+Árbol B
+Árbol B+
+Árbol Rojo-Negro
+Árbol Splay
+Árbol AA
+Permitir al usuario seleccionar que tipo de Árbol desea utilizar para el nuevo índice.
+Enviar al Servidor la información sobre el índice que se desea crear.
+Creación del nuevo índice (Servidor).
+Recibir confirmación del servidor sobre creación del índice.
+Actualización de la interfaz.
+Como usuario espero poder borrar índices que he creado.
+Creación de espacio en ventana principal para poder eliminar un índice creado.
+Eliminación del índice seleccionado (Servidor).
+Recibir del servidor confirmación sobre la eliminación del índice.
+Actualización de la interfaz.
+
+
+
