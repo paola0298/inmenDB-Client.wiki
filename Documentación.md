@@ -8,15 +8,23 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 ***
 
 
-Lista de features
+**Lista de features**
     1. Crear un nuevo esquema.
+
     2. Modificar un esquema.
+
     3. Borrar un esquema.
+
     4. Insertar datos en un esquema.
+
     5. Buscar datos en un esquema.
+
     6. Borrar datos en un esquema.
+
     7. Crear índices.
+
     8. Actualizar índices
+
     9. Borrar índices.
 
 **Historias de usuario**
