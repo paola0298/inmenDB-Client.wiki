@@ -46,7 +46,7 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 
 **Distribución de historias de usuario por criticalidad**
 
-![Dsitribucion](res/images/distribucion.JPG)
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/images/distribucion.JPG)
 
 **Descomposición de historia de usuario en tareas**
 
