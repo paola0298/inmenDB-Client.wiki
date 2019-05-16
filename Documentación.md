@@ -10,7 +10,9 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 
 Lista de features
     1. Crear un nuevo esquema.
+
     2. Modificar un esquema.
+
     3. Borrar un esquema.
     4. Insertar datos en un esquema.
     5. Buscar datos en un esquema.
@@ -33,4 +35,5 @@ Lista de features
     11. Como usuario espero que haya un menú donde pueda crear nuevos índices seleccionado el tipo, con el fin de hacer la búsqueda lo más eficiente posible.
     12. Como usuario quiero elegir el algoritmo de búsqueda en la base de datos.
     13. Como usuario espero poder borrar índices que he creado.
+
 **Distribución de historias de usuario por criticalidad**
