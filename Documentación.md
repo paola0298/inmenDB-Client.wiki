@@ -264,10 +264,27 @@ Estas opciones las envía el servidor y las recibe el cliente
 
 Las estructuras jerárquicas utilizadas en el proyecto fueron:
 _Arboles binarios_ los cuales el nodo hijo derecho mayor a padre, nodo hijo izquierdo menor a izquierdo.
-_AVL_ el cual se basa en un factor de balanceo 
-_SPLAY Tree_  es un Árbol binario de búsqueda auto-balanceable, con la propiedad adicional de que a los elementos accedidos recientemente se accederá más rápidamente en accesos posteriores. Realiza operaciones básicas como pueden ser la inserción, la búsqueda y el borrado en un tiempo del orden de O.
-_Arbol rojo y negro_ es un tipo abstracto de datos. Concretamente, es un árbol binario de búsqueda equilibrado
 
+_AVL_ el cual se basa en un factor de balanceo.
+
+_SPLAY Tree_  es un Árbol binario de búsqueda auto-balanceable, con la propiedad adicional de que a los elementos accedidos recientemente se accederá más rápidamente en accesos posteriores. Realiza operaciones básicas como pueden ser la inserción, la búsqueda y el borrado en un tiempo del orden de O.
+
+_Arbol rojo y negro_ es un tipo abstracto de datos. Concretamente, es un árbol binario de búsqueda equilibrado.
+
+**Problemas encontrados en forma de bugs**
+
+***
+Investigación de los temas para el desarrollo del proyecto
+
+* Por ejemplo, investigar que cosas de javafx funcionaban para lo que queríamos hacer, y adecuarlas para lo que se tenia planeado.
+
+* Investigar como agregar atributos dinámicamente en la ventana de crear registro.
+
+En el desarrollo de los arboles
+
+* Hay muchas fuentes de donde se puede adaptar el código, pero la tienen la misma información, y no siempre los ejemplos que se pueden encontrar funcionan bien para adaptarlos a genéricos.
+
+Falta de confianza para preguntarle al profesor, mas adelante se le hicieron las consultas pero al inicio no.
 
 
 
