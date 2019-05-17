@@ -256,8 +256,9 @@ Estas opciones las envía el servidor y las recibe el cliente
 * success
 * failed
 
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/images/Captura%20de%20pantalla%20de%202019-05-17%2009-24-22.png)
 
-
-
+**Descripción de estructuras de datos desarrolladas**
+Las estructuras de datos desarrolladas fueron 
 
 
