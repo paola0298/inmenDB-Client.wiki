@@ -259,6 +259,15 @@ Estas opciones las envía el servidor y las recibe el cliente
 ![](https://github.com/paola0298/inmenDB-Client/blob/master/res/images/Captura%20de%20pantalla%20de%202019-05-17%2009-24-22.png)
 
 **Descripción de estructuras de datos desarrolladas**
-Las estructuras de datos desarrolladas fueron 
+***
+
+
+Las estructuras jerárquicas utilizadas en el proyecto fueron:
+_Arboles binarios_ los cuales el nodo hijo derecho mayor a padre, nodo hijo izquierdo menor a izquierdo.
+_AVL_ el cual se basa en un factor de balanceo 
+_SPLAY Tree_  es un Árbol binario de búsqueda auto-balanceable, con la propiedad adicional de que a los elementos accedidos recientemente se accederá más rápidamente en accesos posteriores. Realiza operaciones básicas como pueden ser la inserción, la búsqueda y el borrado en un tiempo del orden de O.
+_Arbol rojo y negro_ es un tipo abstracto de datos. Concretamente, es un árbol binario de búsqueda equilibrado
+
+
 
 
