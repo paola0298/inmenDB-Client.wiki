@@ -208,9 +208,30 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 
 ![](https://github.com/paola0298/inmenDB-Client/blob/master/res/images/Captura%20de%20pantalla%20de%202019-05-17%2009-24-22.png)
 
+**Diagrama de clases**
+
+***
+Diagrama de clases del servidor 
+
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Clases.png)
+
+Diagrama de clases del arbol Splay y Rojo y Negro
+
+![Diagrama de clases del arbol Rojo y Negro y Splay](https://github.com/paola0298/inmenDB-Client/blob/master/res/SplayNegro.png)
+
+Diagrama de clases del arbol B, AVL, BinaryTree, Btree
+
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Strucructures.png)
+
+
+Diagrama de clases del cliente 
+
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Cliente.png)
+
+
+
 **Descripción de estructuras de datos desarrolladas**
 ***
-
 
 Las estructuras jerárquicas utilizadas en el proyecto fueron:
 _Arboles binarios_ los cuales el nodo hijo derecho mayor a padre, nodo hijo izquierdo menor a izquierdo.
@@ -222,6 +243,8 @@ _SPLAY Tree_  es un Árbol binario de búsqueda auto-balanceable, con la propied
 _Arbol rojo y negro_ es un tipo abstracto de datos. Concretamente, es un árbol binario de búsqueda equilibrado.
 
 **Descripción detallada de los algoritmos desarrollados**
+
+Se utiliza un HashTable la cual permitirá guardar llaves y valores de las estructuras que se guardaran en el motor de bases de datos, también se utilizo Json la cual permite enviar y recibir los datos, guárdalos de la manera establecida. Los indices utilizan arboles para realizar las búsquedas, el usuario podrá seleccionar el árbol con el que desea buscar. 
 
 **Problemas encontrados en forma de bugs**
 
