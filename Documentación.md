@@ -221,6 +221,8 @@ _SPLAY Tree_  es un Árbol binario de búsqueda auto-balanceable, con la propied
 
 _Arbol rojo y negro_ es un tipo abstracto de datos. Concretamente, es un árbol binario de búsqueda equilibrado.
 
+**Descripción detallada de los algoritmos desarrollados**
+
 **Problemas encontrados en forma de bugs**
 
 ***
