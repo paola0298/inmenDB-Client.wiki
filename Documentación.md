@@ -242,6 +242,17 @@ _SPLAY Tree_  es un Árbol binario de búsqueda auto-balanceable, con la propied
 
 _Arbol rojo y negro_ es un tipo abstracto de datos. Concretamente, es un árbol binario de búsqueda equilibrado.
 
+_Arbol AA_ Son variación de los árboles rojo-negro. Los árboles AA utilizan el concepto de niveles para ayudar a equilibrar los árboles binarios . El nivel de nodo (en lugar de color) se utiliza para equilibrar la información. Un enlace donde los niveles de padres e hijos son iguales, y el nivel de cada nodo de hoja es uno.
+El nivel de los nodos rojos es el mismo que el nivel de sus nodos principales y los enlaces se denominan enlaces horizontales .Por ultimo el nivel de los nodos negros es uno menos que el nivel de su nodo principal.
+
+_Arbol B_ B-Tree es un árbol de búsqueda de auto-equilibrio. En la mayoría de los otros árboles de búsqueda de equilibrio automático quiere decir que todo está en la memoria principal. Para comprender el uso de B-Trees, debemos pensar en la gran cantidad de datos que no caben en la memoria principal.Cuando el número de claves es alto, los datos se leen del disco en forma de bloques. El tiempo de acceso al disco es muy alto en comparación con el tiempo de acceso a la memoria principal. La idea principal de usar B-Trees es reducir la cantidad de accesos al disco.
+
+_Arbol B+_ Un árbol B + se puede ver como un árbol B en el que cada nodo contiene solo claves (no pares clave-valor), y al que se agrega un nivel adicional en la parte inferior con hojas vinculadas.
+
+El valor principal de un árbol B + es el almacenamiento de datos para una recuperación eficiente en un contexto de almacenamiento orientado a bloques.
+
+ 
+
 **Descripción detallada de los algoritmos desarrollados**
 
 Se utiliza un HashTable la cual permitirá guardar llaves y valores de las estructuras que se guardaran en el motor de bases de datos, también se utilizó Json como medio de comunicación enviar y recibir los datos, guárdalos de la manera establecida. Los índices utilizan árboles para realizar las búsquedas, el usuario podrá seleccionar el árbol con el que desea buscar. 
