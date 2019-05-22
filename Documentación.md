@@ -205,56 +205,6 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 * Recibir del servidor confirmación sobre la eliminación del índice.(12.c)
 * Actualización de la interfaz.(12.d)
 
-**Estructura de comunicación JSON**
-***
-
-**Actions:**
-
-En servidor recibe:
-
-
-“createScheme” : “información del esquema” 
-
-“deleteScheme” : “id del esquema que se desea eliminar”
-
-“modifyScheme” : “id del esquema, nueva configuración”
-
-“queryScheme” : “id del esquema que se desea consultar”
-
-“insertData” : “id del esquema donde se van a ingresar los datos, colección de datos a ingresar”
-
-“deleteData” : “id del esquema donde pertenece, id de la colección,  información que se desea eliminar”
-
-“queryData” : “id del esquema donde pertenece, id de la colección que se desea consultar, tipo de búsqueda”
-
-“createIndex” : “id del esquema, id de la colección, columna sobre la que se aplicará el índice, tipo de estructura para búsqueda (árbol)” 
-
-“deleteIndex” : “id del esquema, id de la colección, id del índice”
-
-**En cliente recibe:**
-
-“createScheme” : “status, información actualizada” 
-
-“deleteScheme” : “status”
-
-“modifyScheme” : “status, nueva configuración”
-
-“queryScheme” : “status, información consultada”
-
-“insertData” : “status, información actualizada”
-
-“deleteData” : “status”
-
-“queryData” : “status, resultado de la búsqueda”
-
-“createIndex” : “status, información actualizada”
-
- “deleteIndex” : “status”
-
-**Status:**
-Estas opciones las envía el servidor y las recibe el cliente 
-* success
-* failed
 
 ![](https://github.com/paola0298/inmenDB-Client/blob/master/res/images/Captura%20de%20pantalla%20de%202019-05-17%2009-24-22.png)
 
