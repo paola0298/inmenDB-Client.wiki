@@ -2,7 +2,7 @@
 
 ***
 
-Desarrollar un motor de bases de datos en memoria mediante estructuras de datos lineales y jerárquicas. Estas ultimas permiten acceder a los datos de manera eficiente, unas estructuras son mas eficientes que otras y esto se confirmara en el desarrollo de la base de datos. Se utilizara sockets para que recibir y enviar los datos de las estructuras.
+Desarrollar un motor de bases de datos en memoria mediante estructuras de datos lineales y jerárquicas. Estas últimas permiten acceder a los datos de manera eficiente, unas estructuras son más eficientes que otras y esto se confirmara en el desarrollo de la base de datos. Se utilizara sockets para recibir y enviar los datos de las estructuras.
 
 **Planificación de proyecto**
 ***
@@ -234,7 +234,7 @@ Diagrama de clases del cliente
 ***
 
 Las estructuras jerárquicas utilizadas en el proyecto fueron:
-_Arboles binarios_ los cuales el nodo hijo derecho mayor a padre, nodo hijo izquierdo menor a izquierdo.
+_Árboles binarios_ los cuales el nodo hijo derecho mayor a padre, nodo hijo izquierdo menor a izquierdo.
 
 _AVL_ el cual se basa en un factor de balanceo.
 
@@ -244,22 +244,19 @@ _Arbol rojo y negro_ es un tipo abstracto de datos. Concretamente, es un árbol 
 
 **Descripción detallada de los algoritmos desarrollados**
 
-Se utiliza un HashTable la cual permitirá guardar llaves y valores de las estructuras que se guardaran en el motor de bases de datos, también se utilizo Json la cual permite enviar y recibir los datos, guárdalos de la manera establecida. Los indices utilizan arboles para realizar las búsquedas, el usuario podrá seleccionar el árbol con el que desea buscar. 
+Se utiliza un HashTable la cual permitirá guardar llaves y valores de las estructuras que se guardaran en el motor de bases de datos, también se utilizó Json como medio de comunicación enviar y recibir los datos, guárdalos de la manera establecida. Los índices utilizan árboles para realizar las búsquedas, el usuario podrá seleccionar el árbol con el que desea buscar. 
 
 **Problemas encontrados en forma de bugs**
 
 ***
 Investigación de los temas para el desarrollo del proyecto
 
-* Por ejemplo, investigar que cosas de javafx funcionaban para lo que queríamos hacer, y adecuarlas para lo que se tenia planeado.
+* Por ejemplo, investigar que cosas de javafx funcionaban para lo que queríamos hacer, y adecuarlas para lo que se tenía planeado.
 
-* Investigar como agregar atributos dinámicamente en la ventana de crear registro.
+* Investigar cómo agregar atributos dinámicamente en la ventana de crear registro.
 
-En el desarrollo de los arboles
+En el desarrollo de los árboles
 
 * Hay muchas fuentes de donde se puede adaptar el código, pero la tienen la misma información, y no siempre los ejemplos que se pueden encontrar funcionan bien para adaptarlos a genéricos.
 
-Falta de confianza para preguntarle al profesor, mas adelante se le hicieron las consultas pero al inicio no.
-
-
-
+Falta de confianza para preguntarle al profesor, más adelante se le hicieron las consultas pero al inicio no.
