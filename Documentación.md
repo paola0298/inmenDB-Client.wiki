@@ -213,16 +213,13 @@ Desarrollar un motor de bases de datos en memoria mediante estructuras de datos 
 ***
 Diagrama de clases del servidor 
 
-![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Clases.png)
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Server.png)
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Key.png)
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/HashTableTest.png)
 
-Diagrama de clases del arbol Splay y Rojo y Negro
+Diagrama de clases de las estructuras de arboles utilizados
 
-![Diagrama de clases del arbol Rojo y Negro y Splay](https://github.com/paola0298/inmenDB-Client/blob/master/res/SplayNegro.png)
-
-Diagrama de clases del arbol B, AVL, BinaryTree, Btree
-
-![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Strucructures.png)
-
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/RedBlackNode.png)
 
 Diagrama de clases del cliente 
 
