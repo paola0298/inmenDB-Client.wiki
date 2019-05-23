@@ -223,9 +223,19 @@ Diagrama de clases de las estructuras de arboles utilizados
 
 Diagrama de clases del cliente 
 
-![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Cliente.png)
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Top-Level%20Package.png)
 
+Diagrama de clase para un nuevo esquema
 
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/NewScheme.png)
+
+Diagrama de clases de esquemas
+
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/TableViewTest.png)
+
+Diagrama de clases controlador
+
+![](https://github.com/paola0298/inmenDB-Client/blob/master/res/Controller.png)
 
 **Descripción de estructuras de datos desarrolladas**
 ***
